@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: radial-gradient(circle, #4b0082, #1e90ff, #000428);
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hidden { display: none; }
+
+/* login */
+#login {
+  position: absolute;
+  top: 40%;
+  width: 100%;
+}
+
+/* menu */
+.menu {
+  margin-top: 40px;
+}
+
+button {
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  border-radius: 10px;
+  background: #8a2be2;
+  color: white;
+}
+
+/* panel */
+.panel {
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+/* wheel */
+#wheel {
+  width: 180px;
+  height: 180px;
+  margin: auto;
+  border-radius: 50%;
+  background: conic-gradient(#8a2be2,#1e90ff,#4b0082,#00bfff);
+  transition: transform 4s ease;
+}
+
+#pointer {
+  font-size: 30px;
+}
+
+/* scratch */
+#scratchCanvas {
+  width: 250px;
+  height: 150px;
+  background: gray;
+  border-radius: 10px;
+}
