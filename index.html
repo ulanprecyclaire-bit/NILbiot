@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Love Game Room 💜💙</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>💜 Love Game Room 💙</h1>
+
+<!-- 🔐 LOGIN -->
+<div id="login">
+  <input id="password" type="password" placeholder="Enter password...">
+  <button onclick="unlock()">Unlock 💖</button>
+  <p id="msg"></p>
+  <p id="hint"></p>
+</div>
+
+<!-- 🎮 HUB -->
+<div id="hub" class="hidden">
+
+  <div class="menu">
+    <button onclick="show('cinema')">🎬 Intro</button>
+    <button onclick="show('wheel')">🎡 Wheel</button>
+    <button onclick="show('scratch')">🎟️ Scratch</button>
+    <button onclick="show('end')">🎆 Finish</button>
+  </div>
+
+  <!-- PANEL -->
+  <div id="panel" class="panel hidden">
+    <button onclick="closePanel()">❌ Close</button>
+
+    <!-- 🎬 CINEMA -->
+    <div id="cinemaBox" class="hidden">
+      <canvas id="cinema"></canvas>
+    </div>
+
+    <!-- 🎡 WHEEL -->
+    <div id="wheelBox" class="hidden">
+      <div id="pointer">▼</div>
+      <div id="wheel"></div>
+      <button onclick="spinWheel()">SPIN</button>
+      <p id="wheelResult"></p>
+    </div>
+
+    <!-- 🎟️ SCRATCH -->
+    <div id="scratchBox" class="hidden">
+      <canvas id="scratchCanvas"></canvas>
+      <p id="scratchText">💜 I love you</p>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
